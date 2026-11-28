@@ -19,14 +19,14 @@ const authService = {
         if(response.data?.data?.refreshToken) {
             localStorage.setItem(
                 StorageKeys.REFRESH_TOKEN,
-                response.data.data.accessToken
+                response.data.data.refreshToken
             );
         }
 
         return response.data;
     },
     logout: async () => {
-        const response = await axiosInstance.get("/auth/logout", userdata);
+        const response = await axiosInstance.post("/auth/logout");
         localStorage.removeItem(StorageKeys.ACCESS_TOKEN);
         localStorage.removeItem(StorageKeys.REFRESH_TOKEN);
         return response.data;

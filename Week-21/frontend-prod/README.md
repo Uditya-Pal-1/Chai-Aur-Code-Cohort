@@ -67,7 +67,7 @@ npm run preview
 
 - `authService.register(userData)` → `POST /auth/register`
 - `authService.login(credentials)` → `POST /auth/login`
-- `authService.logout()` → `GET /auth/logout`
+- `authService.logout()` → `POST /auth/logout`
 - `authService.getCurrentUser()` → `POST /auth/current-user`
 - `projectService.getProjects()` → `GET /projects`
 - `projectService.getProjectById(id)` → `GET /projects/:id`

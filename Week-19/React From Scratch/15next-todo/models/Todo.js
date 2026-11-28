@@ -6,7 +6,7 @@ const TodoSchema = new mongoose.Schema({
         required: [true, 'Please Provide a Title'],
         trim: true,
     },
-    isRequired: {
+    isRecorded: {
         type: Boolean,
         default: false,
     },

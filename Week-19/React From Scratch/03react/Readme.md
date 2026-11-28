@@ -31,7 +31,7 @@ npm run format
 
 `npm run format` runs Prettier across the supported source file types.
 
-> Note: `package.json` currently defines `npm run dev` as `node index.js`, but this folder does not contain an `index.js` file. For browser practice, open `index.html` directly or update the script to point to the correct entry file.
+`npm run dev` runs `node script.js` for a quick Node.js smoke test. For browser practice, open `index.html` directly.
 
 ## Purpose
 

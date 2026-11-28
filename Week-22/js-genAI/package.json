@@ -4,13 +4,16 @@
   "description": "",
   "main": "ai.js",
   "scripts": {
-    "dev": "node ai.js"
+    "dev": "node ai.js",
+    "rag:index": "node rag/index.js",
+    "rag:retrieve": "node rag/retrival.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@langchain/community": "^1.1.29",
     "@langchain/openai": "^1.8.4",
     "@langchain/qdrant": "^1.0.3",
     "@types/node": "^26.6.6",

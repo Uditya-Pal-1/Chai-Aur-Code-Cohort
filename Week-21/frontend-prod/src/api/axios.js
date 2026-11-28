@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { StorageKeys } from "../utils/constants.js"
 
-const API_URL = import.meta.env.VITE_API_URL || "http:\\localhost:8000/api/v1"
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000/api/v1"
 
 const axiosInstance = axios.create({
     baseURL: API_URL,
@@ -34,7 +34,7 @@ axiosInstance.interceptors.response.use(
 
                 if(!refreshToken) {
                     localStorage.removeItem(StorageKeys.ACCESS_TOKEN)
-                    window.Location.href = '/login'
+                    window.location.href = '/login'
                     return Promise.reject(error)
                 }
 
@@ -55,7 +55,7 @@ axiosInstance.interceptors.response.use(
                 if( response.data?.data?.refreshToken) {
                     localStorage.setItem(
                         StorageKeys.REFRESH_TOKEN,
-                        response.data.data.accessToken
+                        response.data.data.refreshToken
                     );
                 }
                 originalRequest.headers.Authorization = `Bearer ${response.data.data.accessToken}`
@@ -68,6 +68,8 @@ axiosInstance.interceptors.response.use(
                 return Promise.reject(error)
             }
         }
+
+        return Promise.reject(error)
     }
 )
 

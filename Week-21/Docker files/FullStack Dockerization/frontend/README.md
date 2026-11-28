@@ -47,8 +47,6 @@ docker run -p 80:80 fullstack-frontend
 
 The Dockerfile builds the Vite app in a Node stage, copies `dist/` into an Nginx image, and serves the static files on port `80`.
 
-> Note: the Dockerfile currently contains `ngnix` in the startup command. Correct it to `nginx` before relying on the container.
-
 ## Available scripts
 
 | Command | Description |

@@ -108,7 +108,7 @@ npm install
 npm run dev
 ```
 
-Set `OPENAI_API_KEY` in `.env` before running the AI scripts. Note that the RAG files are practice code and still contain placeholder/incorrect values such as an empty embedding API key, `invokek`, and `modet`; fix those before expecting the scripts to run successfully.
+Set `OPENAI_API_KEY` in `.env` before running the AI scripts. The RAG scripts can be run with `npm run rag:index` to index `rag/readme.pdf` into Qdrant and `npm run rag:retrieve` to ask a question against the indexed context. Start Qdrant with `docker compose up qdrant` from `js-genAI` first.
 
 <div align="center">
 

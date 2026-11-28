@@ -50,7 +50,7 @@ npm test
 
 ## Notes
 
-- `Docker files/FullStack Dockerization` is a learning scaffold. The frontend uses a multi-stage Vite-to-Nginx build, while the backend and Compose files are still minimal and should be reviewed before production use.
+- `Docker files/FullStack Dockerization` now includes a minimal Express backend, a working `docker-compose.yml`, and a multi-stage Vite-to-Nginx frontend build.
 - `frontend-prod` contains reusable Axios interceptors and service modules, but the visible `App.jsx` is still largely the Vite starter UI.
 - The deployment workflow expects a `RENDER_DEPLOY_HOOK` secret in GitHub for the production deploy step.
 

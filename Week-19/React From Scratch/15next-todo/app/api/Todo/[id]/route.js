@@ -60,7 +60,7 @@ export async function DELETE(request, context) {
         if(!todo) {
             return NextResponse.json(
                 {error: 'Todo not found'},
-                {staus: 404}
+                { status: 404 }
             )
         }
         return NextResponse.json({message: 'Todo deleted successfully'});

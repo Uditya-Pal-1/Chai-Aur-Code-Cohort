@@ -74,4 +74,4 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Notes
 
-This is a learning project. Review the update payload carefully: the API route references `isRecorded`, while the Mongoose schema defines `isRequired`; align the field name before relying on that update path.
+This is a learning project. The todo model and API use `isRecorded` for the recorded/completed state.
