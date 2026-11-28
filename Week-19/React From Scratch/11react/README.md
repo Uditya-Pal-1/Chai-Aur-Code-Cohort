@@ -1,16 +1,67 @@
-# React + Vite
+# 11react — Router, State, and Store Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite exercise focused on TanStack Router navigation, Zustand state management, and shared application context.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- Vite 8
+- TanStack Router
+- Zustand
+- ESLint
 
-## React Compiler
+## Project structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+11react/
+├── index.html
+├── package.json
+├── vite.config.js
+├── public/                         # Static assets
+└── src/
+    ├── main.jsx                    # Application entry point
+    ├── App.jsx                     # App shell
+    ├── routeTree.gen.ts            # Generated route tree
+    ├── context/
+    │   └── NotificationContext.jsx # Shared notification state
+    ├── store/
+    │   ├── cartStore.js            # Zustand cart store
+    │   └── cartStorePersist.js     # Persisted cart store variant
+    └── routes/
+        ├── __root.jsx              # Root layout
+        ├── index.jsx               # Home route
+        ├── about.jsx               # About route
+        ├── making-chai.jsx         # Practice/content route
+        ├── Products.lazy.jsx       # Lazy-loaded products route
+        ├── Product.$pid.jsx        # Dynamic product detail route
+        └── app/
+            ├── route.jsx           # Nested app layout
+            └── dashboard.jsx       # Dashboard route
+```
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+The Vite development server usually starts at `http://localhost:5173`.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Build the production bundle into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Concepts practiced
+
+- File-based routing with TanStack Router
+- Dynamic route parameters such as `Product.$pid.jsx`
+- Lazy-loaded routes
+- Zustand stores for cart state
+- Persisted client-side state
+- React context for notifications

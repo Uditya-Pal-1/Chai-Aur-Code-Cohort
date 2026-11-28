@@ -1,36 +1,45 @@
-<h1 align="center">Week - 3 Pricing-Table-Challenge</h1>
+# Pricing Table Challenge
 
-<p align="center">
-    Welcome to my Week Two Assignments repository! Here, you'll find solutions to CSS challenges.
-</p>
+A pricing-page CSS challenge for Week 03. This folder contains the main pricing page, two pricing-card variations, assignment instructions, and reference screenshots.
 
-<hr>
-<br>
+## What is inside
 
-<h2 style="color: #6495ED;">Pricing-Table-Home</h2>
+```text
+pricing-table-challenge/
+├── index.html                 # Main pricing page
+├── page2.html                 # Additional pricing page variation
+├── script.js                  # Page script
+├── pricing-table-1/           # Pricing variation 1
+│   ├── index.html
+│   ├── challenge.css
+│   └── assets/
+├── pricing-table-2/           # Pricing variation 2
+│   ├── index.html
+│   ├── challenge.css
+│   └── assets/
+├── pricing-tables-assignment-instructions.md
+├── screenshots/               # Reference screenshots
+└── package.json               # Optional local server script
+```
 
-<div align="center">
-    <img src="./screenshots/Pricing-Table-Home.png" alt="Pricing-Table-Home-Page" width="500" />
-</div>
+## Run locally
 
-<br>
-<hr>
-<br>
+Open `index.html`, `page2.html`, or one of the nested `index.html` files directly in a browser. To serve the folder with live reload:
 
-<h2 style="color: #6495ED;">Challenge-01</h2>
+```bash
+npm install
+npm start
+```
 
-<div align="center">
-    <img src="./screenshots/chai-aur-fitness-pricing.png" alt="chai-aur-fitness-pricing" width="500" />
-</div>
+`npm start` runs `servor --reload`.
 
-<br>
-<hr>
-<br>
+## Challenge goals
 
-<h2 style="color: #6495ED;">Challenge-02</h2>
+- Design clear pricing tiers that are easy to compare
+- Emphasize the recommended plan without overwhelming the layout
+- Practice feature lists, price display, buttons, and card spacing
+- Adapt the same pricing structure to different visual themes
 
-<div align="center">
-    <img src="./screenshots/chai-patti-pricing.png" alt="chai-patti-pricing" width="500" />
-</div>
+## Screenshots
 
-<br>
+The `screenshots/` folder contains the home pricing reference and two themed pricing-table examples.

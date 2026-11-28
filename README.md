@@ -14,7 +14,7 @@
     <a href="https://www.linkedin.com/in/udityapal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:udityapal2024@gmail.com"><img src="https://img.shields.io/badge/Email-d62d20?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://conventionalcommits.org"><img src="https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg" alt="Conventional Commits" /></a>
-    <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
+    <a href="https://opensource.org/licenses/ISC"><img src="https://img.shields.io/badge/License-ISC-blue.svg" alt="ISC License" /></a>
   </div>
 
   <p align="center">
@@ -33,6 +33,16 @@ This repository captures my progression from foundational web technologies to fu
 
 ---
 
+## Completion Certificate
+
+<div align="center">
+  <a href="certificate/ChaiCodeFullStack-Completion-Certificate-1.png">
+    <img src="certificate/ChaiCodeFullStack-Completion-Certificate-1.png" alt="Chai Aur Code Full Stack Completion Certificate" width="900" />
+  </a>
+</div>
+
+---
+
 ## Overview
 
 This repository is organized as a complete learning archive and includes work across:
@@ -48,11 +58,22 @@ The goal of this repository is to reflect both the learning process and the prac
 
 ---
 
+## Weeks 20–22 at a Glance
+
+The final three weeks focus on production-oriented backend and deployment skills:
+
+- **Week 20 — Advanced Node.js Infrastructure:** Redis caching, pub/sub, rate limiting, BullMQ workers, and Kafka producers/consumers.
+- **Week 21 — Deployment and Operations:** Docker images, containerized frontend/backend apps, PM2-style process practice, production frontend structure, and GitHub Actions deployment.
+- **Week 22 — Authentication and GenAI:** email/password auth, JWT cookies, Google OAuth/OpenID Connect, a Trello-style UI exercise, and OpenAI/LangChain RAG experiments.
+
+---
+
 ## Repository Map
 
 ```text
 Chai-Aur-Code-Cohort/
 ├── README.md
+├── certificate/                       → cohort completion certificate image
 ├── Blogs/                           → notes, articles, and learning writeups
 ├── Projects/                        → bigger product-style builds and case studies
 │   ├── README.md
@@ -79,7 +100,9 @@ Chai-Aur-Code-Cohort/
 ├── Week-17/                         → structured backend architecture
 ├── Week-18/                         → TypeScript and database work
 ├── Week-19/                         → React and full-stack applications
-├── Week-20/                         → final learning and polish
+├── Week-20/                         → advanced Node.js infrastructure
+├── Week-21/                         → Docker, deployment, PM2, and CI/CD
+├── Week-22/                         → authentication, OAuth, GenAI, and UI practice
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── package.json
@@ -153,6 +176,9 @@ mindmap
 | [Week-15](Week-15)                   | Practice project       | full-stack app building                                      | Completed |
 | [Week-17](Week-17)                   | Backend module         | Express APIs, architecture, structured backend work          | Completed |
 | [Week-19](Week-19)                   | React + app work       | frontend patterns and application development                | Completed |
+| [Week-20](Week-20)                   | Infrastructure module  | Redis, BullMQ, Kafka, and advanced Node.js services          | Completed |
+| [Week-21](Week-21)                   | Deployment module      | Docker, PM2/Caddy practice, production frontend, CI/CD        | Completed |
+| [Week-22](Week-22)                   | Auth + GenAI module    | JWT auth, OAuth, RAG, and frontend experiments               | Completed |
 
 ### LeetLab
 
@@ -175,6 +201,9 @@ Examples:
 - [Week-15](Week-15)
 - [Week-17](Week-17)
 - [Week-19](Week-19)
+- [Week-20](Week-20)
+- [Week-21](Week-21)
+- [Week-22](Week-22)
 
 ### Quick Access by Week
 
@@ -199,6 +228,8 @@ Examples:
 - [Week-18](Week-18)
 - [Week-19](Week-19)
 - [Week-20](Week-20)
+- [Week-21](Week-21)
+- [Week-22](Week-22)
 
 ### Writing and Notes
 
@@ -319,7 +350,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [ISC License](LICENSE).
 
 ---
 

@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 15next-todo
 
-## Getting Started
+A Next.js todo application backed by MongoDB through Mongoose, with API routes for creating, reading, updating, and deleting tasks.
 
-First, run the development server:
+## Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- MongoDB
+- Mongoose
+- Axios
+- ESLint
+
+## Project structure
+
+```text
+15next-todo/
+├── app/
+│   ├── layout.js                  # Root layout
+│   ├── page.js                    # Todo UI
+│   ├── globals.css                # Global styles
+│   └── api/
+│       └── Todo/
+│           ├── route.js           # GET all todos, POST create todo
+│           └── [id]/route.js      # GET, PUT, DELETE one todo
+├── libs/
+│   └── mongodb.js                 # Cached Mongoose connection helper
+├── models/
+│   └── Todo.js                    # Todo Mongoose schema
+├── services/
+│   └── todoService.js             # Client API service layer
+├── package.json
+└── next.config.mjs
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Environment
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Create a `.env` file with your MongoDB connection string:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```env
+MONGODB_URL=mongodb://localhost:27017/next-todo
+```
 
-## Learn More
+You can also use a MongoDB Atlas connection string.
 
-To learn more about Next.js, take a look at the following resources:
+## Run locally
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Deploy on Vercel
+## API endpoints
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| `GET` | `/api/Todo` | Fetch all todos sorted by newest first |
+| `POST` | `/api/Todo` | Create a todo with a required `title` |
+| `GET` | `/api/Todo/:id` | Fetch one todo by ID |
+| `PUT` | `/api/Todo/:id` | Update todo fields |
+| `DELETE` | `/api/Todo/:id` | Delete a todo by ID |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Next.js development server |
+| `npm run build` | Build the production application |
+| `npm run start` | Start the production server after building |
+| `npm run lint` | Run ESLint |
+
+## Notes
+
+This is a learning project. Review the update payload carefully: the API route references `isRecorded`, while the Mongoose schema defines `isRequired`; align the field name before relying on that update path.

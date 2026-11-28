@@ -1,16 +1,59 @@
-# React + Vite
+# FullStack Dockerization — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite frontend configured for a containerized full-stack deployment exercise.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- Vite 8
+- ESLint
+- Multi-stage Docker build
+- Nginx Alpine for serving the production build
 
-## React Compiler
+## Project structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+frontend/
+├── Dockerfile          # Build stage with Node, then Nginx serving stage
+├── index.html
+├── package.json
+├── vite.config.js
+├── public/             # Static assets
+└── src/                # React application source
+```
 
-## Expanding the ESLint configuration
+## Run locally without Docker
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+For a production-style local preview:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Docker build
+
+From this `frontend` folder:
+
+```bash
+docker build -t fullstack-frontend .
+docker run -p 80:80 fullstack-frontend
+```
+
+The Dockerfile builds the Vite app in a Node stage, copies `dist/` into an Nginx image, and serves the static files on port `80`.
+
+> Note: the Dockerfile currently contains `ngnix` in the startup command. Correct it to `nginx` before relying on the container.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Build the production bundle into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |

@@ -1,44 +1,50 @@
-<h1 align="center">Week - 3 Landing-Page-challenge</h1>
+# Landing Page Challenge
 
-<p align="center">
-    Welcome to my Week Two Assignments repository! Here, you'll find solutions to CSS challenges.
-</p>
+A full landing-page CSS challenge for Week 03. The folder includes a base landing page, three themed landing-page variations, assignment notes, and reference screenshots.
 
-<hr>
-<br>
+## What is inside
 
-<h2 style="color: #6495ED;">Landing Page</h2>
+```text
+landing-page-challenge/
+├── index.html                 # Main landing page
+├── page2.html                 # Additional page variation
+├── styles.css                 # Shared/base styles
+├── script.js                  # Page script
+├── landing-page-1/            # Themed landing-page variation 1
+│   ├── index.html
+│   ├── challenge.css
+│   └── assets/
+├── landing-page-2/            # Themed landing-page variation 2
+│   ├── index.html
+│   ├── challenge.css
+│   └── assets/
+├── landing-page-3/            # Themed landing-page variation 3
+│   ├── index.html
+│   ├── challenge.css
+│   └── assets/
+├── landing-page-assignment-instructions.md
+├── screenshots/               # Reference screenshots
+└── package.json               # Optional local server script
+```
 
-<div align="center">
-    <img src="./screenshots/Landing-Page.png" alt="Landing-Page" width="500" />
-</div>
+## Run locally
 
-<br>
+Open any `index.html` file directly in a browser, or use the included static server:
 
-<h2 style="color: #6495ED;">01-Landing-Page-challenge (chai-patti) </h2>
+```bash
+npm install
+npm start
+```
 
-<div align="center">
-    <img src="./screenshots/chai-patti.png" alt="Landing-Page-challenge" width="500" />
-</div>
+`npm start` runs `servor --reload`, which serves the folder with live reload.
 
-<br>
-<hr>
-<br>
+## Challenge goals
 
-<h2 style="color: #6495ED;">02-Landing-Page-challenge (chai-aur-fitness) </h2>
+- Build a complete marketing-style page rather than a single component
+- Practice navigation, hero sections, feature blocks, CTAs, and footer layout
+- Compare spacing, typography, and branding across multiple themes
+- Improve responsive behavior and visual hierarchy
 
-<div align="center">
-    <img src="./screenshots/chai-aur-fitness.png" alt="Landing-Page-challenge" width="500" />
-</div>
+## Screenshots
 
-<br>
-<hr>
-<br>
-
-<h2 style="color: #6495ED;">03-Landing-Page-challenge (chai-cohort) </h2>
-
-<div align="center">
-    <img src="./screenshots/chai-cohort.png" alt="Landing-Page-challenge" width="500" />
-</div>
-
-<br>
+The `screenshots/` folder contains the base landing page and themed design references for comparison.

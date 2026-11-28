@@ -1,34 +1,96 @@
-## How to Contribute
-#Thank you for considering contributing to our collaborative learning environment!
-#We welcome any suggestions or improvements that can enhance the learning experience for all cohort members.
-## Pull Requests
-Conventional Commits use the <a href="https://docs.github.com/en/get-started/using-github/github-flow"> GitHub flow </a> as main versioning workflow
+# Contributing to Chai Aur Code Cohort
 
- 1. Fork the repository
- 2. Create a new branch for each feature, fix or improvement
- 3. Send a pull request from each feature branch to the main branch
-It is very important to separate new features or improvements into separate feature branches, and to send a pull request for each branch.
+Thank you for contributing to this collaborative learning repository. This project is a personal learning archive for the Chai aur Code Web Development Cohort, so contributions should improve clarity, correctness, and the learning experience for everyone.
 
-This allow to review and pull in new features or improvements individually.
+## Ways to contribute
 
-## Style Guide
+- Fix typos, broken links, formatting issues, and outdated commands
+- Improve README files and add missing setup instructions
+- Add session notes, summaries, or explanations for weekly work
+- Share small project ideas, debugging tips, or reusable patterns
+- Report bugs in example code or documentation
+- Suggest improvements to project structure or navigation
 
-All pull requests SHOULD adhere to the <a href="https://www.conventionalcommits.org/en/v1.0.0/"> Conventional Commits specification </a>
+Please avoid adding large generated files, secrets, credentials, personal data, or `node_modules` folders.
 
-### Ways To Contribute
-<hr>
-1. Bug Reports and Typos:
+## Before you start
 
-   Help us maintain a clean and error-free repository by reporting any bugs or typos you come across.
+1. Fork the repository.
+2. Create a descriptive branch:
 
-2. Session Notes:
+   ```bash
+   git checkout -b docs/improve-week-readme
+   ```
 
-   Contribute summaries or notes from each cohort session to enhance the collective learning experience.
+3. Keep each pull request focused on one topic.
+4. Test commands and links before submitting.
 
-3. Project Ideas and Tips:
+## Project setup
 
-   Share your creative project ideas, as well as tips and tricks that can benefit fellow learners.
+This repository contains many independent weekly exercises and projects. Most folders do not require a root-level install. Open the specific week or project folder, then follow the README or `package.json` scripts for that project.
 
-4. Anything Valuable:
+For Node.js projects, common commands are:
 
-   Contribute anything that adds value to the community and promotes a collaborative learning environment.
+```bash
+npm install
+npm run dev
+```
+
+Some projects use `pnpm`, Docker, Prisma, MongoDB, PostgreSQL, or other services. Check the relevant folder README before running commands.
+
+## Commit style
+
+This repository follows [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
+Examples:
+
+```text
+docs: complete week 21 deployment readme
+fix: correct API endpoint in week 22 backend guide
+docs: update contributing guidelines
+```
+
+Use one of these prefixes where appropriate:
+
+- `feat:` for new content or examples
+- `fix:` for corrections
+- `docs:` for documentation changes
+- `chore:` for maintenance tasks
+- `style:` for formatting-only changes
+
+## Pull request process
+
+1. Fork the repository and create a branch from `main`.
+2. Make focused changes.
+3. Commit using a clear Conventional Commit message.
+4. Push your branch and open a pull request against `main`.
+5. Include a short description of what changed and why.
+6. Link related issues when applicable.
+
+For documentation changes, verify that:
+
+- Relative links point to existing files or folders
+- Commands match the project scripts
+- Environment variables are documented without real secrets
+- Folder names with spaces or special characters are linked correctly
+
+## Code style
+
+- Prefer clear, beginner-friendly explanations.
+- Keep examples small and runnable.
+- Match the existing documentation style for each week.
+- Do not commit `.env` files, API keys, passwords, or private credentials.
+- Do not commit `node_modules`, build output, or large generated assets unless they are intentionally part of the course material.
+
+## Reporting issues
+
+If you find a typo, broken command, wrong link, or unclear explanation, open an issue with:
+
+- the affected file or folder
+- what is incorrect or unclear
+- what you expected instead
+- any relevant command output
+
+## License
+
+By contributing, you agree that your contributions will be licensed under the repository's [ISC License](LICENSE).

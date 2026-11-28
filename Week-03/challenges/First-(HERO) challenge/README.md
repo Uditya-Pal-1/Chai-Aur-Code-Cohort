@@ -1,35 +1,41 @@
-<h1 align="center">Week - 3 First-Hero-challenge</h1>
+# First Hero Challenge
 
-<p align="center">
-    Welcome to my Week Two Assignments repository! Here, you'll find solutions to CSS challenges.
-</p>
+CSS hero-section practice for Week 03. This folder contains a main hero page plus additional hero layout experiments and reference screenshots.
 
-<hr>
+## What is inside
 
-<h2 style="color: #6495ED;">01-First-Hero-challenge</h2>
+```text
+First-(HERO) challenge/
+├── index.html                 # Main hero page
+├── style.css                  # Main hero styles
+├── asset/
+│   ├── challenge_1.html       # Hero variation 1
+│   ├── challenge_1.css
+│   ├── challenge_2.html       # Hero variation 2
+│   ├── challenge_2.css
+│   ├── script.js
+│   └── assets/                # Logos, images, and icons
+└── screenshots/               # Visual references for the completed designs
+```
 
-<div align="center">
-    <img src="./screenshots/Screenshot%202025-12-10%20154330.png" alt="Practice" width="500" />
-</div>
+## Open the project
 
-<br>
-<hr>
-<br>
+These are static HTML/CSS files, so no build step is required:
 
-<h2 style="color: #6495ED;">02-First-Hero-challenge</h2>
+1. Open `index.html` in a browser.
+2. Open `asset/challenge_1.html` or `asset/challenge_2.html` to compare the hero variations.
+3. Edit `style.css` or the matching challenge stylesheet and refresh the page.
 
-<div align="center">
-    <img src="./screenshots/Screenshot%202025-12-10%20154541.png" alt="Chai Aur Fitness Pricing Table" width="500" />
-</div>
+VS Code Live Server can also be used for a smoother preview workflow.
 
-<br>
-<hr>
-<br>
+## Focus areas
 
-<h2 style="color: #6495ED;">03-First-Hero-challenge</h2>
+- Hero headline and supporting copy hierarchy
+- CTA button styling
+- Spacing, alignment, and visual balance
+- Responsive layout behavior
+- Color, typography, and contrast
 
-<div align="center">
-    <img src="./screenshots/Screenshot%202025-12-10%20154608.png" alt="Chai Aur Fitness Pricing Table" width="500" />
-</div>
+## Screenshots
 
-<br>
+The `screenshots/` folder contains reference images for the three hero design directions included in this challenge.
